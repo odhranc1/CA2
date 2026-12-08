@@ -71,3 +71,31 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
 });
+
+  // 3. Contact form validation + personalised feedback
+  const contactForm = document.getElementById('contactForm');
+  const formSuccess = document.getElementById('formSuccess');
+
+  contactForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    formSuccess.classList.add('d-none');
+    contactForm.classList.add('was-validated');
+
+    if (!contactForm.checkValidity()) {
+      const firstProblem = contactForm.querySelector(':invalid');
+      if (firstProblem) firstProblem.focus();
+      return;
+    }
+
+    const formValues = new FormData(contactForm);
+    const firstName = String(formValues.get('fullName')).trim().split(/\s+/)[0];
+    const reason = formValues.get('reason');
+
+    formSuccess.textContent = 'Thanks ' + firstName + '! Your message about "' +
+      reason + '" passed validation. (Demo only - no email was sent.)';
+    formSuccess.classList.remove('d-none');
+
+    contactForm.reset();
+    contactForm.classList.remove('was-validated');
+    formSuccess.focus();
+  });
