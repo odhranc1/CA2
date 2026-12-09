@@ -131,3 +131,17 @@ h1, h2, h3, .navbar-brand { font-family: 'Plus Jakarta Sans', system-ui, sans-se
 .carousel-caption { text-align: left; left: 8%; right: 8%; bottom: 40px; }
 .carousel-caption h3 { font-weight: 800; }
 .hobby-title { font-size: 1.1rem; font-weight: 700; padding-bottom: 10px; border-bottom: 1px solid #e3e7ee; margin-bottom: 14px; }
+
+/* Contact - dark section */
+.contact-dark { background: var(--ink); color: #fff; }
+.contact-dark .eyebrow { color: #8fb0ff; }
+.contact-intro { color: #c3cad6; max-width: 560px; margin: 0 auto; }
+.contact-tile { display: block; height: 100%; padding: 20px; border-radius: 14px; text-decoration: none; color: #fff;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); transition: background .2s, transform .2s; }
+.contact-tile:hover { background: rgba(255,255,255,.12); color: #fff; transform: translateY(-3px); }
+.contact-tile .fact-label { color: #8fb0ff; }
+.contact-tile strong { display: block; margin-top: 4px; word-break: break-word; }
+.message-panel { color: var(--ink); }
+.contact-tile { transition: none; }
+.site-nav { background: var(--ink); padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.contact-dark .section-title em { color: #8fb0ff; }
