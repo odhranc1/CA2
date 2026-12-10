@@ -17,18 +17,16 @@
       <p class="eyebrow">Data Visualisation CA2</p>
       <h1 class="section-title mb-3">Portfolio <em>features.</em></h1>
       <p class="about-text mb-4">
-        A list of the Bootstrap components and custom JavaScript features used in my portfolio website.
+        This page lists the Bootstrap components and the JavaScript I wrote for my portfolio site.
       </p>
 
-      
       <div class="message-panel mb-5">
-        <h2 class="h5 fw-bold">Live website</h2>
+        <h2 class="h5 fw-bold">Live site</h2>
         <p class="mb-0">
           <a href="https://odhranc1.github.io/CA2/" target="_blank" rel="noopener">https://odhranc1.github.io/CA2/</a>
         </p>
       </div>
 
-    
       <h2 class="h4 fw-bold mb-3">Bootstrap components</h2>
       <table class="table table-hover mb-5">
         <thead>
@@ -38,26 +36,25 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Navbar (responsive, collapse, toggler)</td><td>Main navigation - collapses to a menu on mobile</td></tr>
-          <tr><td>Nav pills + Scrollspy</td><td>Navbar links highlight the section you are viewing</td></tr>
-          <tr><td>Grid system (container, row, col, row-cols, gutters)</td><td>Layout of every section</td></tr>
-          <tr><td>Buttons (solid, outline, sizes)</td><td>Hero, project filters, contact, footer</td></tr>
-          <tr><td>Accordion</td><td>Education - one panel per year with module grades</td></tr>
-          <tr><td>Cards (header, image, body, footer)</td><td>Project cards and skill cards</td></tr>
-          <tr><td>Collapse</td><td>Skill cards open and close as dropdowns</td></tr>
-          <tr><td>List group</td><td>Skill lists and Achievements</td></tr>
-          <tr><td>Modal (x2)</td><td>Project details pop-up and contact card pop-up</td></tr>
-          <tr><td>Carousel (x2) with fade, indicators, controls, captions</td><td>Hobbies - trips and car photos</td></tr>
-          <tr><td>Forms (inputs, select, textarea, labels)</td><td>Contact form, project year filter and search</td></tr>
-          <tr><td>Form validation styles</td><td>Contact form error messages</td></tr>
-          <tr><td>Alert</td><td>Contact form success message</td></tr>
-          <tr><td>Close button</td><td>Both modals</td></tr>
-          <tr><td>Utilities (flex, spacing, text, display, d-none, img-fluid)</td><td>Throughout the page</td></tr>
+          <tr><td>Navbar with collapse and toggler</td><td>Main menu. It turns into a menu button on phones.</td></tr>
+          <tr><td>Nav pills and Scrollspy</td><td>The link for the section you're on turns blue as you scroll.</td></tr>
+          <tr><td>Grid (container, row, columns, row-cols, gutters)</td><td>Layout for every section.</td></tr>
+          <tr><td>Buttons (solid, outline and sizes)</td><td>Hero, project filters, contact section and footer.</td></tr>
+          <tr><td>Accordion</td><td>Education. Each year opens to show its modules and grades.</td></tr>
+          <tr><td>Cards (header, image, body, footer)</td><td>Project cards and skill cards.</td></tr>
+          <tr><td>Collapse</td><td>The skill cards open and close when you click the header.</td></tr>
+          <tr><td>List group</td><td>Skill lists and achievements.</td></tr>
+          <tr><td>Modal (two of them)</td><td>Project details pop-up and the contact card.</td></tr>
+          <tr><td>Carousel (two of them) with fade, indicators, controls and captions</td><td>Trip photos and car photos in the Life section.</td></tr>
+          <tr><td>Forms (input, select, textarea, labels)</td><td>Contact form, plus the year filter and search box in Projects.</td></tr>
+          <tr><td>Form validation styles</td><td>Error messages under each contact form field.</td></tr>
+          <tr><td>Alert</td><td>The message shown after the contact form is sent.</td></tr>
+          <tr><td>Close button</td><td>Top corner of both modals.</td></tr>
+          <tr><td>Utility classes (flex, spacing, text, display, img-fluid)</td><td>Spacing and alignment across the page, and hiding cards that are filtered out.</td></tr>
         </tbody>
       </table>
 
-    
-      <h2 class="h4 fw-bold mb-3">Custom JavaScript features</h2>
+      <h2 class="h4 fw-bold mb-3">JavaScript I wrote</h2>
       <table class="table table-hover mb-5">
         <thead>
           <tr>
@@ -67,33 +64,36 @@
         </thead>
         <tbody>
           <tr>
-            <td>1. Project filter and live search (dynamic)</td>
-            <td>Filters project cards by type (buttons), year (dropdown) and keyword (search box) at the same time.
-              Updates a live result count, shows a "no results" message and has a reset button.</td>
+            <td>1. Project filter and search</td>
+            <td>You can filter projects by type, by year and by typing a keyword. A line under the
+              filters shows how many projects match. If nothing matches, a message appears with a button that
+              resets everything.</td>
           </tr>
           <tr>
             <td>2. Project details modal (dynamic content)</td>
-            <td>One shared modal is filled with the clicked project's title, image, summary and tools,
-              read from data attributes when the modal opens.</td>
+            <td>There's one modal for all the projects. When you click View details, the script reads that card's
+              data attributes and puts its title, image, summary and tools into the modal before it opens.</td>
           </tr>
           <tr>
-            <td>3. Contact form validation and feedback</td>
-            <td>Checks the form with checkValidity(), shows errors beside each field, moves focus to the first
-              problem, and shows a personalised success message using the visitor's name and chosen reason.</td>
+            <td>3. Contact form checks and feedback</td>
+            <td>When the form is submitted, the script checks each field with checkValidity(). If something is
+              wrong, it shows the error under that field and moves the cursor there. If the form is fine, it shows
+              a thank-you message with the person's first name and the reason they picked, then clears the form.
+              No email is actually sent.</td>
           </tr>
         </tbody>
       </table>
 
-      <h2 class="h4 fw-bold mb-3">UX decisions</h2>
+      <h2 class="h4 fw-bold mb-3">Design choices</h2>
       <ul class="list-group mb-5">
-        <li class="list-group-item">Progressive disclosure - the accordion, skill dropdowns and modals keep the page short and let visitors open only what they need.</li>
-        <li class="list-group-item">Responsive layout - columns stack on mobile, and the page was tested at phone, tablet and desktop sizes.</li>
-        <li class="list-group-item">Accessibility - meaningful alt text, labelled form fields, aria attributes and readable colour contrast on dark sections.</li>
-        <li class="list-group-item">Carousels do not autoplay, so visitors control the pace.</li>
-        <li class="list-group-item">Contact is placed last as the final call to action, with a contact button in the navbar so it can be reached from anywhere.</li>
+        <li class="list-group-item">Module grades, skills and project details stay hidden until you open them, so the page doesn't get too long.</li>
+        <li class="list-group-item">Columns stack on phones. I tested the site on phone and desktop widths.</li>
+        <li class="list-group-item">Every image has alt text and every form field has a label. On the dark sections I used a lighter blue so the text is easy to read.</li>
+        <li class="list-group-item">The carousels don't play on their own. You move through the photos yourself.</li>
+        <li class="list-group-item">Contact comes last because getting in touch is what I want visitors to do after reading the page. There's also a Contact link in the navbar.</li>
       </ul>
 
-      <a class="btn btn-accent" href="index.html">Back to portfolio</a>
+      <a class="btn btn-accent" href="index.html">Back to my portfolio</a>
 
     </div>
   </main>
