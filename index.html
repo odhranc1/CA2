@@ -15,7 +15,7 @@
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top" aria-label="Primary navigation">
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark site-nav sticky-top" aria-label="Primary navigation">
     <div class="container">
       <a class="navbar-brand" href="#home">Ódhran<span class="brand-dot">.</span></a>
 
@@ -32,35 +32,34 @@
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#hobbies">Life</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li> 
         </ul>
-        <a class="btn btn-accent nav-cta" href="#contact">Let's talk</a>
-        </li>
-        </ul>
+        
       </div>
     </div>
   </nav>
 
   <main>
-    <section class="hero" id="home">
+        <section class="hero" id="home">
       <div class="container">
-        <div class="row align-items-center hero-row g-5">
+        <div class="row justify-content-center align-items-center hero-row text-center">
+          <div class="col-lg-8 py-5">
 
-          <div class="col-lg-7 order-2 order-lg-1">
-            <p class="eyebrow">AI &amp; Machine Learning Student</p>
-            <h1>Hi, I'm Ódhran</h1>
+            <img src="assets/golfr.jpeg" class="hero-photo img-fluid mb-4"
+                 alt="My blue Volkswagen Golf R">
+
+            <p class="eyebrow">AI & Machine Learning Student</p>
+            <h1>Hi, I'm Ódhran.</h1>
             <p class="lead hero-lead">
-              Final-year student at TUDublin, looking for a graduate role in AI and data science.
+              Final-year student at TU Dublin, looking for a graduate role in AI and data science.
             </p>
-            <div class="d-flex gap-3 flex-wrap">
-              <a class="btn btn-accent btn-lg" href="#projects">My Projects</a>
-              <a class="btn btn-outline-dark btn-lg" href="#contact">Contact Me</a>
+
+            <div class="d-flex gap-3 flex-wrap justify-content-center">
+              <a class="btn btn-accent btn-lg" href="#projects">View my projects</a>
+              <a class="btn btn-outline-dark btn-lg" href="#contact">Contact me</a>
             </div>
-          </div>
 
-          <div class="col-lg-5 order-1 order-lg-2 text-center">
-            <img src="assets/golfr.jpeg" class="hero-photo img-fluid" alt="My Golf R">
           </div>
-
         </div>
       </div>
     </section>
@@ -73,12 +72,11 @@
             <h2 class="section-title">A bit about <em>me.</em></h2>
           </div>
 
-          <div class="col-lg-7">
+                    <div class="col-lg-7">
             <p class="about-text">
-              Hi, I'm Ódhran. I got into computing through a love of problem-solving.
-              I enjoy looking at messy real-world data and building models
-              that turn it into something useful. I'm looking for a graduate role
-              where I can keep learning and develop my skills, in Ireland or abroad.
+              Hi, I'm Ódhran. I got into computing through a love of problem-solving. I enjoy looking at
+              messy real-world data and building models that turn it into something useful. I'm looking
+              for a graduate role where I can keep learning and develop my skills, in Ireland or abroad.
             </p>
 
             <div class="row g-3 mt-2">
@@ -97,7 +95,7 @@
               <div class="col-6 col-md-3">
                 <div class="fact">
                   <span class="fact-label">Year</span>
-                  <strong>4th Year - BSc (Hons)</strong>
+                  <strong>4th Year · BSc (Hons)</strong>
                 </div>
               </div>
               <div class="col-6 col-md-3">
@@ -108,6 +106,8 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
     </section>
     <section class="section-pad section-tint" id="education">
       <div class="container">
@@ -142,7 +142,7 @@
                       <td class="pending">In progress</td>
                     </tr>
                     <tr>
-                      <td>Ethics and IT/Data Governace</td>
+                      <td>Ethics and IT/Data Governance</td>
                       <td class="pending">In progress</td>
                     </tr>
                     <tr>
@@ -163,8 +163,6 @@
               </div>
             </div>
           </div>
-
-          <div class="accordion" id="educationAccordion">
 
             <div class="accordion-item">
               <h3 class="accordion-header">
@@ -213,7 +211,6 @@
               </div>
             </div>
 
-            <div class="accordion" id="educationAccordion">
 
               <div class="accordion-item">
                 <h3 class="accordion-header">
@@ -286,8 +283,6 @@
                 </div>
               </div>
 
-              <div class="accordion" id="educationAccordion">
-
                 <div class="accordion-item">
                   <h3 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
@@ -322,7 +317,7 @@
                             <td>C</td>
                           </tr>
                           <tr>
-                            <td>Visual Design &User</td>
+                            <td>Visual Design & User</td>
                             <td>B</td>
                           </tr>
                           <tr>
@@ -364,7 +359,7 @@
         <h2 class="section-title mb-4">Things I've <em>built.</em></h2>
 
         <div class="row g-3 align-items-end mb-2">
-          <div class="col-lg-8">
+          <div class="col-lg-6">
             <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter projects by type">
               <button class="btn btn-dark type-btn" type="button" data-type-filter="all"
                 aria-pressed="true">All</button>
@@ -374,9 +369,21 @@
                 aria-pressed="false">Deep Learning</button>
               <button class="btn btn-outline-dark type-btn" type="button" data-type-filter="dataviz"
                 aria-pressed="false">Data Visualisation</button>
+              <button class="btn btn-outline-dark type-btn" type="button" data-type-filter="software"
+                aria-pressed="false">Software</button>
             </div>
           </div>
-          <div class="col-lg-4">
+            <div class="col-sm-6 col-lg-3">
+            <label class="form-label" for="yearFilter">Year</label>
+            <select class="form-select" id="yearFilter">
+              <option value="all" selected>All years</option>
+              <option value="2">Year 2</option>
+              <option value="3">Year 3</option>
+              <option value="4">Year 4</option>
+              <option value="personal">Personal projects</option>
+            </select>
+          </div>
+          <div class="col-sm-6 col-lg-3">
             <label class="form-label" for="projectSearch">Search projects</label>
             <input class="form-control" id="projectSearch" type="search" placeholder="e.g. Python, Tableau">
           </div>
@@ -385,13 +392,7 @@
         <p class="project-count" id="projectCount" role="status" aria-live="polite"></p>
 
         <div class="row g-4" id="projectGrid">
-
-          <div class="no-projects d-none" id="noProjects">
-            <p>No projects match that search.</p>
-            <button class="btn btn-accent" id="clearFilters" type="button">Show all projects</button>
-          </div>
-
-          <div class="col-sm-6 col-lg-4 project-item" data-type="ml" data-keywords="stock notifications">
+          <div class="col-sm-6 col-lg-4 project-item" data-type="ml" data-year="personal" data-keywords="stock notifications">
             <article class="card project-card h-100">
               <img src="assets/Stocknoti.jpeg" class="card-img-top" alt="Buy alert sent by the trading alert system">
               <div class="card-body">
@@ -408,7 +409,7 @@
               </div>
               <div class="card-footer">
                 <button class="btn btn-outline-dark btn-sm project-btn" type="button" data-bs-toggle="modal"
-                  data-bs-target="#projectModal" data-title="Stock Buy Options"
+                  data-bs-target="#projectModal" data-title="Trading Alert System"
                   data-summary="I built a model that sends buy notifications when it finds a stock worth buying. It sends push notifications to my phone when it finds an opportunity as well as an hourly breakdown and background checks."
                   data-tools="Python, Pandas, scikit-learn" data-image="assets/Stocknoti.jpeg">
                   View details
@@ -417,8 +418,7 @@
             </article>
           </div>
 
-          <div class="col-sm-6 col-lg-4 project-item" data-type="ml"
-            data-keywords="road collision severity stats19 classification python machine learning">
+          <div class="col-sm-6 col-lg-4 project-item" data-type="ml" data-year="4" data-keywords="road collision severity stats19 classification python machine learning">
             <article class="card project-card h-100">
               <img src="assets/FinalProj.png" class="card-img-top" alt="Chart of road collision severity by category">
               <div class="card-body">
@@ -436,7 +436,7 @@
               <div class="card-footer">
                 <button class="btn btn-outline-dark btn-sm project-btn" type="button" data-bs-toggle="modal"
                   data-bs-target="#projectModal" data-title="Road Collision Severity"
-                  data-summary="This is my 4th Year Final Project, 'Can ML predict RTC severity, and will this lead to safer road and roadplanning' The dashbaord was used to demonsrate my potential reaseach questions."
+                  data-summary="This is my 4th Year Final Project, 'Can ML predict RTC severity, and will this lead to safer roads and road planning' The dashboard was used to demonstrate my potential reasearch questions."
                   data-tools="Python, Pandas, scikit-learn" data-image="assets/FinalProj.png">
                   View details
                 </button>
@@ -444,7 +444,9 @@
             </article>
           </div>
 
-          <div class="col-sm-6 col-lg-4 project-item" data-type="dl"
+          <div class="col-sm-6 col-lg-4 project-item"
+               data-type="dl"
+               data-year="4"
             data-keywords="cnn car image classifier deep learning computer vision colab python">
             <article class="card project-card h-100">
               <img src="assets/CNN.png" class="card-img-top" alt="Confusion matrix from the car image classifier">
@@ -471,7 +473,9 @@
             </article>
           </div>
 
-          <div class="col-sm-6 col-lg-4 project-item" data-type="dataviz"
+          <div class="col-sm-6 col-lg-4 project-item"
+               data-type="dataviz"
+               data-year="4"
             data-keywords="ev battery health tableau dashboard data visualisation">
             <article class="card project-card h-100">
               <img src="assets/EVBattery.png" class="card-img-top" alt="Tableau dashboard showing EV battery health">
@@ -496,7 +500,63 @@
               </div>
             </article>
           </div>
-
+          <div class="col-sm-6 col-lg-4 project-item"
+               data-type="software"
+               data-year="3"
+               data-keywords="word, python">
+            <article class="card project-card h-100">
+              <img src="assets/applegreen.jpg" class="card-img-top"
+                   alt="Applegreen logo">
+              <div class="card-body">
+                <p class="project-type">Software · Year 3</p>
+                <h3 class="card-title">Applegreen Business Solution</h3>
+                <p class="card-text">During the on-campus internship we were tasked with an IT solution, group project as part of a partnership with Applegreen.</p>
+                <ul class="tech-list">
+                  <li>Word</li>
+                  <li>Python</li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-outline-dark btn-sm project-btn" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Applegreen Business Solution"
+                        data-summary="While on the on-campus internship we were given a project in collaboration with Applegreen garages. We were asked to 'Propose a solution that enables Applegreen to: Monitor all 120+ sites continuously. Implement proactive monitoring that identifies potential issues before they get worse and ensure that the solution is scalable as the company grows.' I enjoyed the project and thought it was a great opportunity."
+                        data-tools="Word, Python"
+                        data-image="assets/applegreen.jpg">
+                  View details
+                </button>
+              </div>
+            </article>
+          </div>
+              <div class="col-sm-6 col-lg-4 project-item"
+               data-type="software"
+               data-year="2"
+               data-keywords="html, django, python">
+            <article class="card project-card h-100">
+              <img src="assets/auto-parts.png" class="card-img-top"
+                   alt="AMO carparts">
+              <div class="card-body">
+                <p class="project-type">Software · Year 2</p>
+                <h3 class="card-title">E-commerce website </h3>
+                <p class="card-text">During second year we were tasked with an e-commerce group project. It was built using Django.</p>
+                <ul class="tech-list">
+                  <li>HTML</li>
+                  <li>Django</li>
+                  <li>Python</li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-outline-dark btn-sm project-btn" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="AMO Carparts"
+                        data-summary="In the second semester of second year we were given a project brief that asked us to develop a fully functioning e-commerce website. It had a working shop function where you could add a range of products to your cart and then move onto the checkout page where you would enter your card details and pay. It would also send out a confirmation email to let you know your order had gone through successfully."
+                        data-tools="HTML, Django, Python"
+                        data-image="assets/auto-parts.png">
+                  View details
+                </button>
+              </div>
+            </article>
+          </div>
         </div>
 
         <div class="no-projects d-none" id="noProjects">
@@ -547,7 +607,7 @@
           </article>
 
           <article class="timeline-item">
-            <p class="timeline-date">2025 · Year 3
+            <p class="timeline-date">2025 · Year 3</p>
             <h3>On Campus Internship </h3>
             <p class="timeline-place">TU Dublin </p>
             <p>During the second semester of third year I completed an on campus internship. This was made up of a few
@@ -564,7 +624,7 @@
 
     <section class="section-pad" id="skills">
       <div class="container">
-        <p class="eyebrow">Skills &amp; Achievements</p>
+        <p class="eyebrow">Skills & Achievements</p>
         <h2 class="section-title mb-4">Some of my <em>skills.</em></h2>
 
         <div class="row g-5">
@@ -577,7 +637,6 @@
                   <button class="card-header skill-toggle" type="button" data-bs-toggle="collapse"
                     data-bs-target="#skillsCode" aria-expanded="true" aria-controls="skillsCode">
                     <span>Programming</span>
-                    <span class="skill-count"> Skills</span>
                   </button>
                   <div class="collapse show" id="skillsCode">
                     <ul class="list-group list-group-flush">
@@ -594,7 +653,6 @@
                   <button class="card-header skill-toggle collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#skillsML" aria-expanded="false" aria-controls="skillsML">
                     <span>Machine Learning</span>
-                    <span class="skill-count">Skills</span>
                   </button>
                   <div class="collapse" id="skillsML">
                     <ul class="list-group list-group-flush">
@@ -610,8 +668,7 @@
                 <div class="card skill-card">
                   <button class="card-header skill-toggle collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#skillsData" aria-expanded="false" aria-controls="skillsData">
-                    <span>Data &amp; Tools</span>
-                    <span class="skill-count">Skills</span>
+                    <span>Data & Tools</span>
                   </button>
                   <div class="collapse" id="skillsData">
                     <ul class="list-group list-group-flush">
@@ -629,7 +686,6 @@
                   <button class="card-header skill-toggle collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#skillsPro" aria-expanded="false" aria-controls="skillsPro">
                     <span>Professional</span>
-                    <span class="skill-count">Skills</span>
                   </button>
                   <div class="collapse" id="skillsPro">
                     <ul class="list-group list-group-flush">
@@ -659,7 +715,7 @@
     </section>
     <section class="section-pad" id="hobbies">
       <div class="container">
-            <p class="eyebrow">Interests &amp; Pastimes</p>
+            <p class="eyebrow">Interests & Pastimes</p>
         <h2 class="section-title mb-5">Outside of college <em>life.</em></h2>
 
        
@@ -736,7 +792,7 @@
             </p>
           </div>
           <div class="col-lg-7 order-lg-1">
-            <div id="carCarousel" class="carousel slide carousel-fade mt-4">
+            <div id="carCarousel" class="carousel slide carousel-fade">
 
               <div class="carousel-indicators">
                 <button type="button" data-bs-target="#carCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -754,13 +810,13 @@
                   </div>
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/R2.jpeg" class="d-block w-100 trip-img" alt="Describe this photo">
+                  <img src="assets/R2.jpeg" class="d-block w-100 trip-img" alt="Blue Golf R">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/R3.jpeg" class="d-block w-100 trip-img" alt="Describe this photo">
+                  <img src="assets/R3.jpeg" class="d-block w-100 trip-img" alt="Blue Golf R">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/R4.jpeg" class="d-block w-100 trip-img" alt="Describe this photo">
+                  <img src="assets/R4.jpeg" class="d-block w-100 trip-img" alt="Blue Golf R">
                 </div>
               </div>
 
@@ -774,6 +830,8 @@
               </button>
           </div>
         </div>
+       </div>
+      </div>
     </section>
 
         <section class="section-pad contact-dark" id="contact">
@@ -892,7 +950,14 @@
       </div>
     </section>
 
+  </main>
 
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p class="mb-0">&copy; 2026 Ódhran Chamberlain · Built with Bootstrap 5</p>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
 
 </body>
 

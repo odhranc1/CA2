@@ -1,12 +1,15 @@
-// Odhran Chamberlain portfolio - custom JavaScript
-// Bootstrap handles the navbar collapse, accordion, modal and carousel.
-// The features below are my own code.
+// Ódhran Chamberlain portfolio - custom JavaScript
+// Bootstrap handles the navbar collapse, accordion, collapse cards, modals and carousels.
 
 document.addEventListener('DOMContentLoaded', function () {
 
-  // 1. Project filter + live search (custom JS feature 1)
+  // 0. Scrollspy - highlights the current section in the navbar 
+  const scrollSpy = new bootstrap.ScrollSpy(document.body, { target: '#mainNav' });
+
+  // 1. Project filter: type buttons + year dropdown + live search 
   const projectItems = document.querySelectorAll('.project-item');
   const typeButtons = document.querySelectorAll('[data-type-filter]');
+  const yearFilter = document.getElementById('yearFilter');
   const projectSearch = document.getElementById('projectSearch');
   const projectCount = document.getElementById('projectCount');
   const noProjects = document.getElementById('noProjects');
@@ -18,8 +21,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     projectItems.forEach(function (item) {
       const typeOk = activeType === 'all' || item.dataset.type === activeType;
+      const yearOk = yearFilter.value === 'all' || item.dataset.year === yearFilter.value;
       const textOk = item.dataset.keywords.includes(searchTerm);
-      const show = typeOk && textOk;
+      const show = typeOk && yearOk && textOk;
 
       item.classList.toggle('d-none', !show);
       if (show) matches++;
@@ -46,16 +50,18 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   projectSearch.addEventListener('input', applyProjectFilters);
+  yearFilter.addEventListener('change', applyProjectFilters);
 
   document.getElementById('clearFilters').addEventListener('click', function () {
     projectSearch.value = '';
+    yearFilter.value = 'all';
     typeButtons[0].click();
     projectSearch.focus();
   });
 
   applyProjectFilters();
 
-    // 2. Project details modal (custom JS feature 2 - dynamic content)
+  // 2. Project details modal 
   const projectModal = document.getElementById('projectModal');
 
   projectModal.addEventListener('show.bs.modal', function (event) {
@@ -70,9 +76,7 @@ document.addEventListener('DOMContentLoaded', function () {
     image.alt = 'Screenshot of ' + card.dataset.title;
   });
 
-});
-
-  // 3. Contact form validation + personalised feedback
+  // 3. Contact form validation + personalised feedback 
   const contactForm = document.getElementById('contactForm');
   const formSuccess = document.getElementById('formSuccess');
 
@@ -99,3 +103,5 @@ document.addEventListener('DOMContentLoaded', function () {
     contactForm.classList.remove('was-validated');
     formSuccess.focus();
   });
+
+});

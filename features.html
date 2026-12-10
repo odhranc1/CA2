@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features · Ódhran Chamberlain Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <main class="section-pad">
+    <div class="container">
+
+      <p class="eyebrow">Data Visualisation CA2</p>
+      <h1 class="section-title mb-3">Portfolio <em>features.</em></h1>
+      <p class="about-text mb-4">
+        A list of the Bootstrap components and custom JavaScript features used in my portfolio website.
+      </p>
+
+      
+      <div class="message-panel mb-5">
+        <h2 class="h5 fw-bold">Live website</h2>
+        <p class="mb-0">
+          <a href="https://odhranc1.github.io/CA2/" target="_blank" rel="noopener">https://odhranc1.github.io/CA2/</a>
+        </p>
+      </div>
+
+    
+      <h2 class="h4 fw-bold mb-3">Bootstrap components</h2>
+      <table class="table table-hover mb-5">
+        <thead>
+          <tr>
+            <th scope="col">Component</th>
+            <th scope="col">Where it's used</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Navbar (responsive, collapse, toggler)</td><td>Main navigation - collapses to a menu on mobile</td></tr>
+          <tr><td>Nav pills + Scrollspy</td><td>Navbar links highlight the section you are viewing</td></tr>
+          <tr><td>Grid system (container, row, col, row-cols, gutters)</td><td>Layout of every section</td></tr>
+          <tr><td>Buttons (solid, outline, sizes)</td><td>Hero, project filters, contact, footer</td></tr>
+          <tr><td>Accordion</td><td>Education - one panel per year with module grades</td></tr>
+          <tr><td>Cards (header, image, body, footer)</td><td>Project cards and skill cards</td></tr>
+          <tr><td>Collapse</td><td>Skill cards open and close as dropdowns</td></tr>
+          <tr><td>List group</td><td>Skill lists and Achievements</td></tr>
+          <tr><td>Modal (x2)</td><td>Project details pop-up and contact card pop-up</td></tr>
+          <tr><td>Carousel (x2) with fade, indicators, controls, captions</td><td>Hobbies - trips and car photos</td></tr>
+          <tr><td>Forms (inputs, select, textarea, labels)</td><td>Contact form, project year filter and search</td></tr>
+          <tr><td>Form validation styles</td><td>Contact form error messages</td></tr>
+          <tr><td>Alert</td><td>Contact form success message</td></tr>
+          <tr><td>Close button</td><td>Both modals</td></tr>
+          <tr><td>Utilities (flex, spacing, text, display, d-none, img-fluid)</td><td>Throughout the page</td></tr>
+        </tbody>
+      </table>
+
+    
+      <h2 class="h4 fw-bold mb-3">Custom JavaScript features</h2>
+      <table class="table table-hover mb-5">
+        <thead>
+          <tr>
+            <th scope="col">Feature</th>
+            <th scope="col">What it does</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. Project filter and live search (dynamic)</td>
+            <td>Filters project cards by type (buttons), year (dropdown) and keyword (search box) at the same time.
+              Updates a live result count, shows a "no results" message and has a reset button.</td>
+          </tr>
+          <tr>
+            <td>2. Project details modal (dynamic content)</td>
+            <td>One shared modal is filled with the clicked project's title, image, summary and tools,
+              read from data attributes when the modal opens.</td>
+          </tr>
+          <tr>
+            <td>3. Contact form validation and feedback</td>
+            <td>Checks the form with checkValidity(), shows errors beside each field, moves focus to the first
+              problem, and shows a personalised success message using the visitor's name and chosen reason.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 class="h4 fw-bold mb-3">UX decisions</h2>
+      <ul class="list-group mb-5">
+        <li class="list-group-item">Progressive disclosure - the accordion, skill dropdowns and modals keep the page short and let visitors open only what they need.</li>
+        <li class="list-group-item">Responsive layout - columns stack on mobile, and the page was tested at phone, tablet and desktop sizes.</li>
+        <li class="list-group-item">Accessibility - meaningful alt text, labelled form fields, aria attributes and readable colour contrast on dark sections.</li>
+        <li class="list-group-item">Carousels do not autoplay, so visitors control the pace.</li>
+        <li class="list-group-item">Contact is placed last as the final call to action, with a contact button in the navbar so it can be reached from anywhere.</li>
+      </ul>
+
+      <a class="btn btn-accent" href="index.html">Back to portfolio</a>
+
+    </div>
+  </main>
+</body>
+
+</html>
